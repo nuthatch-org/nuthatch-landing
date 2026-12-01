@@ -108,8 +108,8 @@
     "html_url": "https://github.com/nuthatch-org/burrmill",
     "description": "SQL over sealed Parquet segments with exact integer arithmetic and refuse-on-overflow. Faster than DuckDB on the queries an indexer actually runs.",
     "language": "Rust",
-    "stargazers_count": 2,
-    "pushed_at": "2026-11-30T04:39:41Z"
+    "stargazers_count": 1,
+    "pushed_at": "2026-12-01T21:24:44Z"
   },
   {
     "name": "burrmill-wasm",
@@ -408,6 +408,14 @@
     "pushed_at": "2026-11-13T17:34:15Z"
   },
   {
+    "name": "graph-node",
+    "html_url": "https://github.com/nuthatch-org/graph-node",
+    "description": "Graph Node indexes data from blockchains such as Ethereum and serves it over GraphQL",
+    "language": null,
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-01T15:12:11Z"
+  },
+  {
     "name": "graph-sentinel",
     "html_url": "https://github.com/nuthatch-org/graph-sentinel",
     "description": "Read-only sentinel for Graph indexers: frozen deployments, suspect POIs, REO shortfalls, broken payment paths",
@@ -621,7 +629,7 @@
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
     "stargazers_count": 9,
-    "pushed_at": "2026-11-30T07:43:02Z"
+    "pushed_at": "2026-12-01T19:12:41Z"
   },
   {
     "name": "nuthatch-desk",
@@ -645,7 +653,7 @@
     "description": "Website for Nuthatch, the self-hosted, AI-native blockchain indexer. Astro, static, zero third-party resources.",
     "language": "Astro",
     "stargazers_count": 0,
-    "pushed_at": "2026-11-28T12:43:31Z"
+    "pushed_at": "2026-12-01T16:06:15Z"
   },
   {
     "name": "nuthatch-landing",
@@ -653,7 +661,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-11-29T14:15:13Z"
+    "pushed_at": "2026-11-30T16:55:22Z"
   },
   {
     "name": "nuthatch-tui-client",
