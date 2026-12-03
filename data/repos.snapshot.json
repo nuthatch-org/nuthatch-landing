@@ -5,7 +5,7 @@
     "description": "nuthatch-org profile",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-11-28T12:23:55Z"
+    "pushed_at": "2026-12-02T05:34:47Z"
   },
   {
     "name": "aave-v3",
@@ -109,7 +109,7 @@
     "description": "SQL over sealed Parquet segments with exact integer arithmetic and refuse-on-overflow. Faster than DuckDB on the queries an indexer actually runs.",
     "language": "Rust",
     "stargazers_count": 1,
-    "pushed_at": "2026-12-01T21:24:44Z"
+    "pushed_at": "2026-12-03T05:00:35Z"
   },
   {
     "name": "burrmill-wasm",
@@ -317,7 +317,7 @@
     "description": "A network-quality judge for The Graph. Block-pinned GraphQL probes and JCS hashing catch indexers serving confident, well-formed garbage.",
     "language": "Rust",
     "stargazers_count": 0,
-    "pushed_at": "2026-11-13T17:18:01Z"
+    "pushed_at": "2026-12-02T10:53:50Z"
   },
   {
     "name": "forsage-bsc",
@@ -557,7 +557,7 @@
     "description": "Lodestar's Rust backend: one process that owns every server-side route and fronts the nuthatch nests with a global admission gate, request coalescing and a derived freshness model.",
     "language": "Rust",
     "stargazers_count": 0,
-    "pushed_at": "2026-11-28T13:00:53Z"
+    "pushed_at": "2026-12-02T16:44:14Z"
   },
   {
     "name": "lido",
@@ -629,7 +629,7 @@
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
     "stargazers_count": 9,
-    "pushed_at": "2026-12-01T19:12:41Z"
+    "pushed_at": "2026-12-03T03:54:13Z"
   },
   {
     "name": "nuthatch-desk",
@@ -653,7 +653,7 @@
     "description": "Website for Nuthatch, the self-hosted, AI-native blockchain indexer. Astro, static, zero third-party resources.",
     "language": "Astro",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-01T16:06:15Z"
+    "pushed_at": "2026-12-03T00:57:57Z"
   },
   {
     "name": "nuthatch-landing",
@@ -661,7 +661,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-11-30T16:55:22Z"
+    "pushed_at": "2026-12-01T23:52:56Z"
   },
   {
     "name": "nuthatch-tui-client",
