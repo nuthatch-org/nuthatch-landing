@@ -109,7 +109,7 @@
     "description": "SQL over sealed Parquet segments with exact integer arithmetic and refuse-on-overflow. Faster than DuckDB on the queries an indexer actually runs.",
     "language": "Rust",
     "stargazers_count": 1,
-    "pushed_at": "2026-12-04T05:43:24Z"
+    "pushed_at": "2026-12-05T10:19:56Z"
   },
   {
     "name": "burrmill-wasm",
@@ -117,7 +117,7 @@
     "description": "Burrmill compiled to wasm32: nest queries in a browser tab",
     "language": "JavaScript",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-03T20:40:50Z"
+    "pushed_at": "2026-12-05T13:16:45Z"
   },
   {
     "name": "camp",
@@ -629,7 +629,7 @@
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
     "stargazers_count": 9,
-    "pushed_at": "2026-12-04T03:07:08Z"
+    "pushed_at": "2026-12-05T13:49:26Z"
   },
   {
     "name": "nuthatch-desk",
@@ -661,7 +661,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-03T05:01:29Z"
+    "pushed_at": "2026-12-04T05:57:25Z"
   },
   {
     "name": "nuthatch-tui-client",
@@ -845,7 +845,7 @@
     "description": "A portfolio tracking, analytics, accounting and management application that protects your privacy",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-11-19T09:48:24Z"
+    "pushed_at": "2026-12-04T16:23:54Z"
   },
   {
     "name": "rotki-agent-tools",
