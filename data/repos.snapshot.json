@@ -13,7 +13,7 @@
     "description": "nuthatch nest: Aave V3 on Ethereum",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-11-18T08:35:29Z"
+    "pushed_at": "2026-12-09T09:40:40Z"
   },
   {
     "name": "aave-v3-arbitrum",
@@ -109,7 +109,7 @@
     "description": "SQL over sealed Parquet segments with exact integer arithmetic and refuse-on-overflow. Faster than DuckDB on the queries an indexer actually runs.",
     "language": "Rust",
     "stargazers_count": 1,
-    "pushed_at": "2026-12-08T16:07:18Z"
+    "pushed_at": "2026-12-09T17:36:00Z"
   },
   {
     "name": "burrmill-wasm",
@@ -245,7 +245,7 @@
     "description": "Dispatch is a decentralised JSON-RPC service built on The Graph Protocol’s Horizon framework",
     "language": "Rust",
     "stargazers_count": 0,
-    "pushed_at": "2026-11-25T08:17:08Z"
+    "pushed_at": "2026-12-09T07:23:53Z"
   },
   {
     "name": "doudouchain-v2-nest",
@@ -277,7 +277,7 @@
     "description": "nuthatch nest: ENS Registry on Ethereum",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-11-13T18:02:45Z"
+    "pushed_at": "2026-12-09T09:40:46Z"
   },
   {
     "name": "epoch-block-oracle-nest",
@@ -349,7 +349,7 @@
     "description": "Gateway-in-a-Box: a self-hostable Graph Protocol subgraph gateway for Horizon / Arbitrum One",
     "language": "Rust",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-08T13:23:15Z"
+    "pushed_at": "2026-12-09T07:23:32Z"
   },
   {
     "name": "gib-skill",
@@ -373,7 +373,7 @@
     "description": "The Graph Academy: community-owned learning site for The Graph. Role-based paths, checked against the Horizon-era protocol, with every number sourced and dated.",
     "language": "MDX",
     "stargazers_count": 0,
-    "pushed_at": "2026-11-28T14:09:09Z"
+    "pushed_at": "2026-12-09T07:24:28Z"
   },
   {
     "name": "graph-allocations-nest",
@@ -413,7 +413,7 @@
     "description": "Graph Node indexes data from blockchains such as Ethereum and serves it over GraphQL",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-12-08T16:31:36Z"
+    "pushed_at": "2026-12-08T20:30:16Z"
   },
   {
     "name": "graph-sentinel",
@@ -557,7 +557,7 @@
     "description": "Lodestar's Rust backend: one process that owns every server-side route and fronts the nuthatch nests with a global admission gate, request coalescing and a derived freshness model.",
     "language": "Rust",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-08T11:32:42Z"
+    "pushed_at": "2026-12-09T10:30:41Z"
   },
   {
     "name": "lido",
@@ -629,7 +629,7 @@
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
     "stargazers_count": 9,
-    "pushed_at": "2026-12-08T16:43:02Z"
+    "pushed_at": "2026-12-09T17:42:35Z"
   },
   {
     "name": "nuthatch-desk",
@@ -653,7 +653,7 @@
     "description": "Website for Nuthatch, the self-hosted, AI-native blockchain indexer. Astro, static, zero third-party resources.",
     "language": "Astro",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-08T15:00:32Z"
+    "pushed_at": "2026-12-09T16:22:07Z"
   },
   {
     "name": "nuthatch-landing",
@@ -661,7 +661,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-07T16:59:51Z"
+    "pushed_at": "2026-12-08T16:43:13Z"
   },
   {
     "name": "nuthatch-tui-client",
@@ -989,7 +989,7 @@
     "description": "A nuthatch nest: Uniswap V3 on Arbitrum. Every pool discovered from the factory, with swaps, prices, and volume. One binary, one config, SQL. No graph-node, no gateway.",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-10-09T18:32:48Z"
+    "pushed_at": "2026-12-09T09:40:43Z"
   },
   {
     "name": "uniswap-v4-base",
