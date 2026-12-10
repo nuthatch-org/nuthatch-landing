@@ -106,10 +106,10 @@
   {
     "name": "burrmill",
     "html_url": "https://github.com/nuthatch-org/burrmill",
-    "description": "SQL over sealed Parquet segments with exact integer arithmetic and refuse-on-overflow. Faster than DuckDB on the queries an indexer actually runs.",
+    "description": "DuckDB's SQL dialect in pure Rust, with overflow errors and verifiable receipts",
     "language": "Rust",
     "stargazers_count": 1,
-    "pushed_at": "2026-12-09T17:36:00Z"
+    "pushed_at": "2026-12-10T20:20:57Z"
   },
   {
     "name": "burrmill-wasm",
@@ -413,7 +413,7 @@
     "description": "Graph Node indexes data from blockchains such as Ethereum and serves it over GraphQL",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-12-08T20:30:16Z"
+    "pushed_at": "2026-12-10T05:29:20Z"
   },
   {
     "name": "graph-sentinel",
@@ -629,7 +629,7 @@
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
     "stargazers_count": 9,
-    "pushed_at": "2026-12-09T17:42:35Z"
+    "pushed_at": "2026-12-10T18:13:00Z"
   },
   {
     "name": "nuthatch-desk",
@@ -653,7 +653,7 @@
     "description": "Website for Nuthatch, the self-hosted, AI-native blockchain indexer. Astro, static, zero third-party resources.",
     "language": "Astro",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-09T16:22:07Z"
+    "pushed_at": "2026-12-10T04:51:09Z"
   },
   {
     "name": "nuthatch-landing",
@@ -661,7 +661,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-08T16:43:13Z"
+    "pushed_at": "2026-12-09T18:58:18Z"
   },
   {
     "name": "nuthatch-tui-client",
@@ -781,7 +781,7 @@
     "description": "Polymarket on Polygon as a nuthatch nest: Conditional Tokens, the CTF exchanges and the NegRisk adapter in SQL on your own machine",
     "language": "SQL",
     "stargazers_count": 0,
-    "pushed_at": "2026-11-14T07:38:25Z"
+    "pushed_at": "2026-12-10T04:49:12Z"
   },
   {
     "name": "postcard-s0-pages",
