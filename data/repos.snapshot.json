@@ -13,7 +13,7 @@
     "description": "nuthatch nest: Aave V3 on Ethereum",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-12-09T09:40:40Z"
+    "pushed_at": "2026-12-13T09:17:27Z"
   },
   {
     "name": "aave-v3-arbitrum",
@@ -109,7 +109,7 @@
     "description": "DuckDB's SQL dialect in pure Rust, with overflow errors and verifiable receipts",
     "language": "Rust",
     "stargazers_count": 1,
-    "pushed_at": "2026-12-12T20:15:09Z"
+    "pushed_at": "2026-12-13T18:53:00Z"
   },
   {
     "name": "burrmill-wasm",
@@ -277,7 +277,7 @@
     "description": "nuthatch nest: ENS Registry on Ethereum",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-12-09T09:40:46Z"
+    "pushed_at": "2026-12-13T09:17:30Z"
   },
   {
     "name": "epoch-block-oracle-nest",
@@ -629,7 +629,7 @@
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
     "stargazers_count": 9,
-    "pushed_at": "2026-12-12T18:03:53Z"
+    "pushed_at": "2026-12-13T18:59:57Z"
   },
   {
     "name": "nuthatch-desk",
@@ -653,7 +653,7 @@
     "description": "Website for Nuthatch, the self-hosted, AI-native blockchain indexer. Astro, static, zero third-party resources.",
     "language": "Astro",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-12T17:22:23Z"
+    "pushed_at": "2026-12-13T16:20:33Z"
   },
   {
     "name": "nuthatch-landing",
@@ -661,7 +661,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-11T21:58:14Z"
+    "pushed_at": "2026-12-12T20:44:09Z"
   },
   {
     "name": "nuthatch-tui-client",
@@ -781,7 +781,7 @@
     "description": "Polymarket on Polygon as a nuthatch nest: Conditional Tokens, the CTF exchanges and the NegRisk adapter in SQL on your own machine",
     "language": "SQL",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-10T04:49:12Z"
+    "pushed_at": "2026-12-13T17:55:38Z"
   },
   {
     "name": "postcard-s0-pages",
@@ -989,7 +989,7 @@
     "description": "A nuthatch nest: Uniswap V3 on Arbitrum. Every pool discovered from the factory, with swaps, prices, and volume. One binary, one config, SQL. No graph-node, no gateway.",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-12-09T09:40:43Z"
+    "pushed_at": "2026-12-13T09:17:28Z"
   },
   {
     "name": "uniswap-v4-base",
