@@ -165,6 +165,8 @@
     }
   ],
   "hide": [
+    "rotki",
+    "rotki-nuthatch",
     "amp",
     "nuthatch-landing"
   ]
