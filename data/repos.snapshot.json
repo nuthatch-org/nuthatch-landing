@@ -109,7 +109,7 @@
     "description": "DuckDB's SQL dialect in pure Rust, with overflow errors and verifiable receipts",
     "language": "Rust",
     "stargazers_count": 1,
-    "pushed_at": "2026-12-14T09:24:38Z"
+    "pushed_at": "2026-12-15T12:08:30Z"
   },
   {
     "name": "burrmill-wasm",
@@ -629,7 +629,7 @@
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
     "stargazers_count": 9,
-    "pushed_at": "2026-12-14T21:16:10Z"
+    "pushed_at": "2026-12-15T08:05:25Z"
   },
   {
     "name": "nuthatch-desk",
@@ -653,7 +653,7 @@
     "description": "Website for Nuthatch, the self-hosted, AI-native blockchain indexer. Astro, static, zero third-party resources.",
     "language": "Astro",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-13T22:15:14Z"
+    "pushed_at": "2026-12-15T12:19:15Z"
   },
   {
     "name": "nuthatch-landing",
@@ -661,7 +661,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-13T19:56:13Z"
+    "pushed_at": "2026-12-15T12:19:20Z"
   },
   {
     "name": "nuthatch-tui-client",
@@ -853,7 +853,7 @@
     "description": "Claude Code skills for rotki users: sync doctor, decoder and accounting-rule assistant, tax-report reconciler",
     "language": "Python",
     "stargazers_count": 0,
-    "pushed_at": "2026-11-20T12:39:19Z"
+    "pushed_at": "2026-12-15T12:19:30Z"
   },
   {
     "name": "rotki-nuthatch",
@@ -861,7 +861,7 @@
     "description": "A portfolio tracking, analytics, accounting and management application that protects your privacy",
     "language": "Python",
     "stargazers_count": 0,
-    "pushed_at": "2026-11-20T10:33:14Z"
+    "pushed_at": "2026-12-15T12:19:26Z"
   },
   {
     "name": "SDSCE",
