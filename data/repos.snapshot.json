@@ -109,7 +109,7 @@
     "description": "DuckDB's SQL dialect in pure Rust, with overflow errors and verifiable receipts",
     "language": "Rust",
     "stargazers_count": 1,
-    "pushed_at": "2026-12-15T12:08:30Z"
+    "pushed_at": "2026-12-17T06:55:55Z"
   },
   {
     "name": "burrmill-wasm",
@@ -629,7 +629,7 @@
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
     "stargazers_count": 9,
-    "pushed_at": "2026-12-16T07:39:52Z"
+    "pushed_at": "2026-12-17T07:05:46Z"
   },
   {
     "name": "nuthatch-desk",
@@ -661,7 +661,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-16T07:00:08Z"
+    "pushed_at": "2026-12-16T15:58:39Z"
   },
   {
     "name": "nuthatch-tui-client",
