@@ -629,7 +629,7 @@
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
     "stargazers_count": 9,
-    "pushed_at": "2026-12-18T03:05:32Z"
+    "pushed_at": "2026-12-19T07:46:06Z"
   },
   {
     "name": "nuthatch-desk",
@@ -661,7 +661,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-17T11:40:50Z"
+    "pushed_at": "2026-12-18T11:19:24Z"
   },
   {
     "name": "nuthatch-tui-client",
