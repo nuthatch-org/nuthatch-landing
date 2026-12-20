@@ -109,7 +109,7 @@
     "description": "DuckDB's SQL dialect in pure Rust, with overflow errors and verifiable receipts",
     "language": "Rust",
     "stargazers_count": 1,
-    "pushed_at": "2026-12-17T06:55:55Z"
+    "pushed_at": "2026-12-20T10:11:02Z"
   },
   {
     "name": "burrmill-wasm",
@@ -198,6 +198,14 @@
     "language": "TypeScript",
     "stargazers_count": 0,
     "pushed_at": "2026-11-19T13:11:15Z"
+  },
+  {
+    "name": "crotalus",
+    "html_url": "https://github.com/nuthatch-org/crotalus",
+    "description": "Community package manager for Rattle — Cargo-like manifests, lockfiles, and Bazel/proof orchestration.",
+    "language": "Rust",
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-20T00:40:59Z"
   },
   {
     "name": "data-services-nest",
@@ -294,6 +302,14 @@
     "language": "SQL",
     "stargazers_count": 0,
     "pushed_at": "2026-11-17T16:45:39Z"
+  },
+  {
+    "name": "evm-abi-rt",
+    "html_url": "https://github.com/nuthatch-org/evm-abi-rt",
+    "description": "Formally verified clean-room EVM ABI and event log decoder written in Rattle.",
+    "language": "Python",
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-20T00:34:51Z"
   },
   {
     "name": "feldera",
@@ -629,7 +645,7 @@
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
     "stargazers_count": 9,
-    "pushed_at": "2026-12-19T07:46:06Z"
+    "pushed_at": "2026-12-20T09:57:54Z"
   },
   {
     "name": "nuthatch-desk",
@@ -653,7 +669,7 @@
     "description": "Website for Nuthatch, the self-hosted, AI-native blockchain indexer. Astro, static, zero third-party resources.",
     "language": "Astro",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-16T06:59:45Z"
+    "pushed_at": "2026-12-20T09:58:53Z"
   },
   {
     "name": "nuthatch-landing",
@@ -661,7 +677,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-18T11:19:24Z"
+    "pushed_at": "2026-12-19T10:46:34Z"
   },
   {
     "name": "nuthatch-tui-client",
@@ -880,6 +896,14 @@
     "pushed_at": "2026-10-13T09:09:48Z"
   },
   {
+    "name": "seal-cut-rt",
+    "html_url": "https://github.com/nuthatch-org/seal-cut-rt",
+    "description": "Formally verified Rattle kernel for Nuthatch's seal-cut, adaptive window, and reorg/finality logic.",
+    "language": "Python",
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-20T00:38:04Z"
+  },
+  {
     "name": "seaport",
     "html_url": "https://github.com/nuthatch-org/seaport",
     "description": "nuthatch nest: Seaport 1.6 on Ethereum",
@@ -958,6 +982,14 @@
     "language": "HTML",
     "stargazers_count": 0,
     "pushed_at": "2026-11-23T17:49:51Z"
+  },
+  {
+    "name": "uint-rt",
+    "html_url": "https://github.com/nuthatch-org/uint-rt",
+    "description": "uint-rt: functionally verified big-integer (U256, I256, BigUint) crate for Rattle",
+    "language": null,
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-20T05:12:49Z"
   },
   {
     "name": "uniswap-v2",
