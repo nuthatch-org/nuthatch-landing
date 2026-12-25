@@ -109,7 +109,15 @@
     "description": "DuckDB's SQL dialect in pure Rust, with overflow errors and verifiable receipts",
     "language": "Rust",
     "stargazers_count": 1,
-    "pushed_at": "2026-12-24T12:23:26Z"
+    "pushed_at": "2026-12-25T11:49:29Z"
+  },
+  {
+    "name": "burrmill-blood",
+    "html_url": "https://github.com/nuthatch-org/burrmill-blood",
+    "description": "Parallel Blood rewrite of burrmill (local columnar SQL engine)",
+    "language": "Python",
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-25T10:14:45Z"
   },
   {
     "name": "burrmill-wasm",
@@ -198,14 +206,6 @@
     "language": "TypeScript",
     "stargazers_count": 0,
     "pushed_at": "2026-11-19T13:11:15Z"
-  },
-  {
-    "name": "crotalus",
-    "html_url": "https://github.com/nuthatch-org/crotalus",
-    "description": "Community package manager for Rattle — Cargo-like manifests, lockfiles, and Bazel/proof orchestration.",
-    "language": "Rust",
-    "stargazers_count": 0,
-    "pushed_at": "2026-12-20T00:40:59Z"
   },
   {
     "name": "data-services-nest",
@@ -310,6 +310,14 @@
     "language": "Python",
     "stargazers_count": 0,
     "pushed_at": "2026-12-22T08:30:53Z"
+  },
+  {
+    "name": "evm-blood",
+    "html_url": "https://github.com/nuthatch-org/evm-blood",
+    "description": "Pure-Blood EVM bytecode executor and cast-style CLI with compiler-enforced zero-needs interpreter core, verified against Ethereum execution-spec tests",
+    "language": "Python",
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-25T02:31:02Z"
   },
   {
     "name": "feldera",
@@ -454,6 +462,14 @@
     "language": "TypeScript",
     "stargazers_count": 0,
     "pushed_at": "2026-11-28T14:08:18Z"
+  },
+  {
+    "name": "graph-sync-blood",
+    "html_url": "https://github.com/nuthatch-org/graph-sync-blood",
+    "description": "Standalone Blood fast-sync engine for graph-node subgraphs with bit-for-bit PoI v2 parity and bulk Postgres COPY",
+    "language": "Shell",
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-25T10:22:03Z"
   },
   {
     "name": "graph-tap-escrow-nest",
@@ -629,7 +645,7 @@
     "description": "The index of prebuilt Nuthatch nests: packaged indexing definitions that replace a rented subgraph with a self-hosted one.",
     "language": "Shell",
     "stargazers_count": 0,
-    "pushed_at": "2026-11-18T08:15:50Z"
+    "pushed_at": "2026-12-25T10:50:46Z"
   },
   {
     "name": "nutcracker",
@@ -644,8 +660,16 @@
     "html_url": "https://github.com/nuthatch-org/nuthatch",
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
-    "stargazers_count": 10,
-    "pushed_at": "2026-12-24T11:51:04Z"
+    "stargazers_count": 11,
+    "pushed_at": "2026-12-25T10:50:06Z"
+  },
+  {
+    "name": "nuthatch-blood",
+    "html_url": "https://github.com/nuthatch-org/nuthatch-blood",
+    "description": "Parallel Blood rewrite of Nuthatch (local EVM indexer)",
+    "language": "Python",
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-24T18:26:30Z"
   },
   {
     "name": "nuthatch-desk",
@@ -669,7 +693,7 @@
     "description": "Website for Nuthatch, the self-hosted, AI-native blockchain indexer. Astro, static, zero third-party resources.",
     "language": "Astro",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-24T11:27:38Z"
+    "pushed_at": "2026-12-24T12:57:21Z"
   },
   {
     "name": "nuthatch-landing",
@@ -677,7 +701,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-23T12:18:46Z"
+    "pushed_at": "2026-12-24T12:27:56Z"
   },
   {
     "name": "nuthatch-tui-client",
@@ -758,6 +782,14 @@
     "language": null,
     "stargazers_count": 0,
     "pushed_at": "2026-11-13T18:01:45Z"
+  },
+  {
+    "name": "parquet-blood",
+    "html_url": "https://github.com/nuthatch-org/parquet-blood",
+    "description": "Fast single-binary Parquet CLI written in Blood with zero-needs core and DuckDB/PyArrow parity",
+    "language": null,
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-25T08:15:37Z"
   },
   {
     "name": "peeranha-nest",
@@ -1021,7 +1053,7 @@
     "description": "A nuthatch nest: Uniswap V3 on Arbitrum. Every pool discovered from the factory, with swaps, prices, and volume. One binary, one config, SQL. No graph-node, no gateway.",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-12-13T09:17:28Z"
+    "pushed_at": "2026-12-25T10:50:45Z"
   },
   {
     "name": "uniswap-v4-base",
