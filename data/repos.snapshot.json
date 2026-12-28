@@ -109,7 +109,7 @@
     "description": "DuckDB's SQL dialect in pure Rust, with overflow errors and verifiable receipts",
     "language": "Rust",
     "stargazers_count": 2,
-    "pushed_at": "2026-12-27T07:43:45Z"
+    "pushed_at": "2026-12-28T06:32:35Z"
   },
   {
     "name": "burrmill-blood",
@@ -117,7 +117,7 @@
     "description": "Parallel Blood rewrite of burrmill (local columnar SQL engine)",
     "language": "Python",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-25T10:14:45Z"
+    "pushed_at": "2026-12-28T01:15:45Z"
   },
   {
     "name": "burrmill-wasm",
@@ -437,7 +437,7 @@
     "description": "Graph Node indexes data from blockchains such as Ethereum and serves it over GraphQL",
     "language": null,
     "stargazers_count": 0,
-    "pushed_at": "2026-12-26T22:03:52Z"
+    "pushed_at": "2026-12-28T12:46:06Z"
   },
   {
     "name": "graph-sentinel",
@@ -660,8 +660,8 @@
     "html_url": "https://github.com/nuthatch-org/nuthatch",
     "description": "Be your own indexer. One Rust binary, one command, live indexed API in under two minutes. No mandatory third-party data dependency.",
     "language": "Rust",
-    "stargazers_count": 14,
-    "pushed_at": "2026-12-26T22:23:39Z"
+    "stargazers_count": 15,
+    "pushed_at": "2026-12-28T12:38:05Z"
   },
   {
     "name": "nuthatch-blood",
@@ -701,7 +701,7 @@
     "description": "Landing page for The Night's Watch, an open community for the people who build and hold the data layer of web3.",
     "language": "CSS",
     "stargazers_count": 0,
-    "pushed_at": "2026-12-26T11:41:14Z"
+    "pushed_at": "2026-12-27T11:47:46Z"
   },
   {
     "name": "nuthatch-tui-client",
